@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alexhales5656.github.io/mens-caps-and-hats-material-guide/sitemap.xml
